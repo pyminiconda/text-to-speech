@@ -43,7 +43,7 @@ Built with a **FastAPI** backend and a **React + Vite** frontend.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/text-to-speech.git
+git clone https://github.com/pyminiconda/text-to-speech.git
 cd text-to-speech
 ```
 
